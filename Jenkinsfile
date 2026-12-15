@@ -12,7 +12,7 @@ pipeline{
       }
       stage('Application build and test'){
         steps{
-          bat 'C://users//vvce//appdata//local//python,exe'
+          bat 'C:\\Users\\pmpka\\AppData\\Local\\Programs\\Python\\Python313\\python.exe'
         }
       }
       stage('Build and tag docker'){
